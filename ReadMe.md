@@ -1,73 +1,86 @@
-# Hi, I'm Ali Usama 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ali Usama: AI · NLP · Machine Learning"/>
+</p>
 
-**Artificial Intelligence student at Aror University of Art, Architecture, Design & Heritage** · NLP · Machine Learning · Python
+<p align="center">
+  <a href="https://github.com/uui-licht">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FACC15&center=true&vCenter=true&width=640&lines=Building+NLP+for+Urdu%2C+Sindhi+%26+Roman+Urdu;Classical+models+vs+transformers%2C+measured+honestly;Python+%C2%B7+scikit-learn+%C2%B7+Hugging+Face;Open+to+AI%2FML+%26+NLP+internships" alt="Typing intro"/>
+  </a>
+</p>
 
-I build practical AI tools and measure them honestly. Right now I'm working on NLP for Pakistani languages (Urdu, Sindhi and Roman Urdu) and on how reliably we can compare machine-learning models on small datasets.
-
----
-
-## 🚀 Featured projects
-
-### [SmartText AI](https://github.com/uui-licht/smarttext-ai)
-
-A text-analytics app that runs a fast classical model and a transformer side by side for every task, with confidence and latency in milliseconds.
-
-* Covers POS tagging, named entities, English and Roman Urdu sentiment, keywords and summaries.
-* Detects 176 languages plus Roman Urdu. A Sindhi/Pashto letter rule lifts Sindhi accuracy from 81% to 100%.
-* Every metric was measured on public test sets.
-
-`Python` `Streamlit` `spaCy` `scikit-learn` `Hugging Face Transformers` `fastText`
-
-### [Ranking reliability of classical learners](https://github.com/uui-licht/tabular-ranking-reliability)
-
-A study of how reliably train/test splits rank 9 classical learners (logistic regression to XGBoost and LightGBM) on 37 small public datasets. It covers 100 splits each and 35,100 model fits, analysed with Kendall's tau, top-learner agreement and sequential stopping.
-
-`Python` `scikit-learn` `XGBoost` `LightGBM` `pandas`
-
-### [OOP with Java](https://github.com/uui-licht/OOP-with-Java)
-
-Lab work covering the core of object-oriented programming in Java: loops and arrays, strings, classes, inheritance, polymorphism and abstract classes.
-
-`Java` `OOP`
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=uui-licht&label=Profile%20views&color=6366f1&style=flat-square" alt="Profile views"/>
+  <a href="mailto:aliusama.king@gmail.com"><img src="https://img.shields.io/badge/Email-aliusama.king-facc15?style=flat-square&logo=gmail&logoColor=black" alt="Email"/></a>
+  <a href="https://instagram.com/_aliusama_"><img src="https://img.shields.io/badge/Instagram-__aliusama__-c084fc?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
 
 ---
 
-## 🛠️ Tech I work with
+### 👋 About me
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)<br/>
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)<br/>
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
+```python
+class AliUsama:
+    university = "Aror University of Art, Architecture, Design & Heritage"
+    studying   = "Artificial Intelligence"
+    focus      = ["NLP for low-resource languages", "model evaluation", "practical AI apps"]
+    languages  = {"code": ["Python", "Java", "C++", "JavaScript"], "human": ["Urdu", "Sindhi", "English"]}
+    motto      = "Build it, then measure it honestly."
+```
 
-## 🔬 Current focus
+### 🚀 Featured projects
 
-- NLP for low-resource languages: Urdu, Sindhi and Roman Urdu.
-- Evaluating language models and classical baselines with careful, reproducible benchmarks.
-- Building small, useful AI apps that run on an ordinary CPU.
+#### 🧠 [SmartText AI](https://github.com/uui-licht/smarttext-ai)
 
-## 🎯 Open to
+Text analytics that runs a fast classical model and a transformer **side by side**: POS/NER, English & Roman Urdu sentiment, keywords, summaries, and language detection for 176 languages. A letter rule lifts Sindhi detection from **81% → 100%**.
 
-AI/ML and NLP internships, research collaborations, and projects in Python.
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/uui-licht/smarttext-ai"><img src="https://raw.githubusercontent.com/uui-licht/smarttext-ai/main/report/screenshots/01_home.jpg" alt="SmartText AI home screen"/></a></td>
+    <td width="50%"><a href="https://github.com/uui-licht/smarttext-ai"><img src="https://raw.githubusercontent.com/uui-licht/smarttext-ai/main/report/screenshots/04_sentiment.jpg" alt="Classical vs transformer sentiment"/></a></td>
+  </tr>
+</table>
 
-## 🤝 Connect
+<p>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54"/>
+  <img src="https://img.shields.io/badge/Streamlit-FE4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/fastText-0467DF?style=flat-square"/>
+</p>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliusama.king@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/_aliusama_)
+#### 📚 More work
 
-## 📊 GitHub stats
+<p align="center">
+  <a href="https://github.com/uui-licht/tabular-ranking-reliability"><img height="140" src="https://github-readme-stats.shion.dev/api/pin/?username=uui-licht&repo=tabular-ranking-reliability&theme=tokyonight&hide_border=true" alt="tabular-ranking-reliability"/></a>
+  <a href="https://github.com/uui-licht/OOP-with-Java"><img height="140" src="https://github-readme-stats.shion.dev/api/pin/?username=uui-licht&repo=OOP-with-Java&theme=tokyonight&hide_border=true" alt="OOP-with-Java"/></a>
+</p>
 
-![](https://github-readme-stats.shion.dev/api?username=uui-licht&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=uui-licht&theme=dark&hide_border=true&layout=compact)
+### 🛠️ Tech I use
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,java,cpp,js,html,css,fastapi,mysql,git,github,vscode,linux&perline=7" alt="Skills"/>
+  </a>
+</p>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=uui-licht&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=uui-licht&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=uui-licht&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</p>
+
+### 🐍 Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uui-licht/uui-licht/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uui-licht/uui-licht/output/github-snake.svg"/>
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/uui-licht/uui-licht/output/github-snake-dark.svg"/>
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:facc15&height=120&section=footer&animation=twinkling" width="100%" alt=""/>
