@@ -26,7 +26,7 @@ A study of how reliably train/test splits rank 9 classical learners (logistic re
 
 ### [OOP with Java](https://github.com/uui-licht/OOP-with-Java)
 
-Lab work covering the core of object-oriented programming in Java: classes, inheritance, polymorphism, abstraction and interfaces.
+Lab work covering the core of object-oriented programming in Java: loops and arrays, strings, classes, inheritance, polymorphism and abstract classes.
 
 `Java` `OOP`
 
