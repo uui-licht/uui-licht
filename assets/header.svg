@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ali Usama: AI student building NLP for Urdu, Sindhi and Roman Urdu">
-  <title>Ali Usama · AI &amp; NLP</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ali Usama: full-stack software engineer building web apps, APIs, desktop software and AI tools">
+  <title>Ali Usama · Full-Stack Software Engineer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a0f24"/>
@@ -84,28 +84,28 @@
     <!-- floating letters: English, Urdu/Sindhi script, code -->
     <g class="font" font-size="34" font-weight="600">
       <text class="glyph" x="655" y="300">Aa</text>
-      <text class="glyph gl2" x="640" y="110" font-size="40">ع</text>
+      <text class="glyph gl2" x="640" y="110" font-size="34">&lt;/&gt;</text>
       <text class="glyph gl3" x="690" y="205" font-size="28">{ }</text>
-      <text class="glyph gl4" x="1130" y="120" font-size="38">س</text>
+      <text class="glyph gl4" x="1130" y="120" font-size="30">=&gt;</text>
       <text class="glyph gl5" x="700" y="330" font-size="30">λ</text>
-      <text class="glyph gl6" x="1110" y="300" font-size="36">ڪ</text>
+      <text class="glyph gl6" x="1110" y="300" font-size="28">SQL</text>
     </g>
 
     <!-- left: intro -->
     <g class="font">
       <g class="rise d1">
-        <rect x="88" y="54" width="250" height="34" rx="17" fill="#facc15" fill-opacity="0.10" stroke="#facc15" stroke-opacity="0.45"/>
+        <rect x="88" y="54" width="262" height="34" rx="17" fill="#facc15" fill-opacity="0.10" stroke="#facc15" stroke-opacity="0.45"/>
         <circle class="pulse" cx="110" cy="71" r="5" fill="#facc15"/>
         <circle cx="110" cy="71" r="5" fill="#facc15"/>
-        <text class="mono" x="124" y="76" font-size="14" fill="#fde68a">building SmartText AI</text>
+        <text class="mono" x="124" y="76" font-size="14" fill="#fde68a">shipping full-stack apps</text>
       </g>
       <text class="rise d2" x="86" y="160" font-size="72" font-weight="800" fill="url(#name)" letter-spacing="-1.5">Ali Usama</text>
       <g class="rise d3">
-        <rect class="swipe" x="84" y="190" width="372" height="40" rx="8" fill="url(#hl)" transform="skewX(-8)"/>
-        <text x="100" y="219" font-size="25" font-weight="700" fill="#1a1405">AI · NLP · Machine Learning</text>
+        <rect class="swipe" x="84" y="190" width="438" height="40" rx="8" fill="url(#hl)" transform="skewX(-8)"/>
+        <text x="100" y="219" font-size="25" font-weight="700" fill="#1a1405">Full-Stack · Backend · Desktop</text>
       </g>
-      <text class="rise d4" x="88" y="276" font-size="19" fill="#c7d2fe">Teaching machines to read Urdu, Sindhi &amp; Roman Urdu</text>
-      <text class="rise d4 mono" x="88" y="312" font-size="14" fill="#818cf8">&gt; Aror University · Python · Transformers · scikit-learn<tspan class="caret" fill="#facc15"> ▌</tspan></text>
+      <text class="rise d4" x="88" y="276" font-size="19" fill="#c7d2fe">Web apps, APIs, desktop software &amp; AI tools</text>
+      <text class="rise d4 mono" x="88" y="312" font-size="14" fill="#818cf8">&gt; React · Node.js · Express · Python · Java · SQL<tspan class="caret" fill="#facc15"> ▌</tspan></text>
     </g>
 
     <!-- right: a small neural network with data flowing through it -->
@@ -141,8 +141,8 @@
         <circle class="node" cx="1080" cy="245" r="15"/><circle class="lit glow  n5" cx="1080" cy="245" r="11"/>
       </g>
       <g class="mono" font-size="12" fill="#a5b4fc" fill-opacity="0.8">
-        <text x="770" y="340">text in</text>
-        <text x="1046" y="285">meaning out</text>
+        <text x="772" y="340">request</text>
+        <text x="1050" y="285">response</text>
       </g>
     </g>
   </g>

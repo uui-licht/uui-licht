@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Terminal: whoami Ali Usama, AI student at Aror University; focus NLP for Urdu, Sindhi and Roman Urdu; projects smarttext-ai, tabular-ranking-reliability, OOP-with-Java; status open to AI/ML and NLP internships">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Terminal: whoami Ali Usama, full-stack software engineer and AI student at Aror University; stack React, Node.js, Express, Python, Java, SQL; projects school-management-system, smarttext-ai, leaf-doctor, stream-clipper, hotel-management-system; status open to software engineering internships">
   <title>About Ali Usama</title>
   <defs>
     <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
@@ -57,23 +57,23 @@
     <g class="m">
       <text x="32" y="86"><tspan class="prompt">➜</tspan><tspan class="path" dx="10">~</tspan><tspan class="cmd" dx="12">whoami</tspan></text>
       <rect class="cover t1" style="--w:72px" x="84" y="68" width="72" height="26"/>
-      <text class="o o1" x="32" y="118"><tspan class="hi">Ali Usama</tspan><tspan class="out"> · Artificial Intelligence student at Aror University</tspan></text>
+      <text class="o o1" x="32" y="118"><tspan class="hi">Ali Usama</tspan><tspan class="out"> · full-stack software engineer · AI student at Aror University</tspan></text>
 
       <!-- 2: focus -->
-      <text x="32" y="160"><tspan class="prompt">➜</tspan><tspan class="path" dx="10">~</tspan><tspan class="cmd" dx="12">cat focus.txt</tspan></text>
+      <text x="32" y="160"><tspan class="prompt">➜</tspan><tspan class="path" dx="10">~</tspan><tspan class="cmd" dx="12">cat stack.txt</tspan></text>
       <rect class="cover t2" style="--w:146px" x="84" y="142" width="146" height="26"/>
-      <text class="o o2 out" x="32" y="192">NLP for Urdu, Sindhi &amp; Roman Urdu  ·  honest model evaluation  ·  AI apps that run on a CPU</text>
+      <text class="o o2 out" x="32" y="192">React · Vite · Tailwind  ·  Node.js · Express · FastAPI  ·  Python · Java  ·  MySQL · SQLite</text>
 
       <!-- 3: projects -->
       <text x="32" y="234"><tspan class="prompt">➜</tspan><tspan class="path" dx="10">~</tspan><tspan class="cmd" dx="12">ls projects/</tspan></text>
       <rect class="cover t3" style="--w:136px" x="84" y="216" width="136" height="26"/>
-      <text class="o o3" x="32" y="266"><tspan class="path">smarttext-ai/</tspan><tspan class="path" dx="28">tabular-ranking-reliability/</tspan><tspan class="path" dx="28">OOP-with-Java/</tspan></text>
+      <text class="o o3" x="32" y="266"><tspan class="path">school-management-system/</tspan><tspan class="path" dx="22">smarttext-ai/</tspan><tspan class="path" dx="22">leaf-doctor/</tspan><tspan class="path" dx="22">stream-clipper/</tspan><tspan class="path" dx="22">hotel-management-system/</tspan></text>
 
       <!-- 4: status -->
       <text x="32" y="306"><tspan class="prompt">➜</tspan><tspan class="path" dx="10">~</tspan><tspan class="cmd" dx="12">echo $STATUS</tspan></text>
       <rect class="cover t4" style="--w:136px" x="84" y="288" width="136" height="26"/>
-      <text class="o o4" x="250" y="306"><tspan class="ok">✔</tspan><tspan class="out"> open to AI/ML &amp; NLP internships</tspan></text>
-      <rect class="caret" x="632" y="290" width="11" height="21" fill="#facc15"/>
+      <text class="o o4" x="250" y="306"><tspan class="ok">✔</tspan><tspan class="out"> open to software engineering internships</tspan></text>
+      <rect class="caret" x="690" y="290" width="11" height="21" fill="#facc15"/>
     </g>
   </g>
   <rect class="border" x="1" y="1" width="1198" height="328" rx="16" fill="none" stroke="url(#edge)" stroke-width="2"/>
