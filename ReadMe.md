@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ali Usama: Full-Stack Software Engineer. Web apps, REST APIs, desktop software and AI tools."/>
+  <img src="assets/header.svg" width="100%" alt="Ali Usama: Full-Stack Software Engineer who ships. Web apps, REST APIs, desktop software and AI tools. Available for remote work."/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Full-stack+apps+with+React+%2B+Node.js+%2B+Express;REST+APIs%2C+JWT+auth+and+SQL+databases;Desktop+software+in+Java+and+Python;AI+tools+that+run+on+a+normal+CPU;Open+to+remote+roles+%E2%80%94+let%27s+talk!" alt="Full-stack apps with React and Node.js · REST APIs, JWT auth and SQL · Desktop software in Java and Python · AI tools on a normal CPU"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=FB923C&center=true&vCenter=true&width=700&lines=Full-stack+apps+with+React+%2B+Node.js+%2B+Express;REST+APIs%2C+JWT+auth+and+SQL+databases;Desktop+software+in+Java+and+Python;AI+tools+that+run+on+a+normal+CPU;Open+to+remote+roles+%E2%80%94+let%27s+talk!" alt="Full-stack apps with React and Node.js · REST APIs, JWT auth and SQL · Desktop software in Java and Python · AI tools on a normal CPU"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20software%20engineering%20roles-a3e635?style=for-the-badge&labelColor=0b1026" alt="Open to remote software engineering roles"/>
+  <img src="https://img.shields.io/badge/%E2%97%8F%20Open%20to-Remote%20software%20engineering%20roles-f97316?style=for-the-badge&labelColor=0a0a0a" alt="Open to remote software engineering roles"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aliusama081/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Usama-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b1026" alt="LinkedIn"/></a>
-  <a href="mailto:aliusama.king@gmail.com"><img src="https://img.shields.io/badge/Email-aliusama.king-22d3ee?style=flat-square&logo=gmail&logoColor=white&labelColor=0b1026" alt="Email"/></a>
-  <a href="https://instagram.com/_aliusama_"><img src="https://img.shields.io/badge/Instagram-__aliusama__-f472b6?style=flat-square&logo=instagram&logoColor=white&labelColor=0b1026" alt="Instagram"/></a>
-  <img src="https://komarev.com/ghpvc/?username=uui-licht&label=Profile%20views&color=8b5cf6&style=flat-square" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/aliusama081/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Usama-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="LinkedIn"/></a>
+  <a href="mailto:aliusama.king@gmail.com"><img src="https://img.shields.io/badge/Email-aliusama.king-f97316?style=flat-square&logo=gmail&logoColor=white&labelColor=0a0a0a" alt="Email"/></a>
+  <a href="https://instagram.com/_aliusama_"><img src="https://img.shields.io/badge/Instagram-__aliusama__-ef4444?style=flat-square&logo=instagram&logoColor=white&labelColor=0a0a0a" alt="Instagram"/></a>
+  <img src="https://komarev.com/ghpvc/?username=uui-licht&label=Profile%20views&color=fbbf24&style=flat-square" alt="Profile views"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -36,16 +36,16 @@ A full-stack school platform: an **ERP** for the principal and staff, a **public
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-0b1026?style=flat-square&logo=react&logoColor=22d3ee"/>
-  <img src="https://img.shields.io/badge/Vite-0b1026?style=flat-square&logo=vite&logoColor=8b5cf6"/>
-  <img src="https://img.shields.io/badge/Tailwind-0b1026?style=flat-square&logo=tailwindcss&logoColor=22d3ee"/>
-  <img src="https://img.shields.io/badge/Node.js-0b1026?style=flat-square&logo=nodedotjs&logoColor=a3e635"/>
-  <img src="https://img.shields.io/badge/Express-0b1026?style=flat-square&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-0b1026?style=flat-square&logo=sqlite&logoColor=22d3ee"/>
-  <img src="https://img.shields.io/badge/JWT-0b1026?style=flat-square&logo=jsonwebtokens&logoColor=f472b6"/>
+  <img src="https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=f97316"/>
+  <img src="https://img.shields.io/badge/Vite-141414?style=flat-square&logo=vite&logoColor=ef4444"/>
+  <img src="https://img.shields.io/badge/Tailwind-141414?style=flat-square&logo=tailwindcss&logoColor=f97316"/>
+  <img src="https://img.shields.io/badge/Node.js-141414?style=flat-square&logo=nodedotjs&logoColor=fb923c"/>
+  <img src="https://img.shields.io/badge/Express-141414?style=flat-square&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLite-141414?style=flat-square&logo=sqlite&logoColor=f97316"/>
+  <img src="https://img.shields.io/badge/JWT-141414?style=flat-square&logo=jsonwebtokens&logoColor=fbbf24"/>
 </p>
 
-<img src="assets/title-projects.svg" width="100%" alt="Projects"/>
+<img src="assets/title-projects.svg" width="100%" alt="Selected work"/>
 
 <table>
   <tr>
@@ -74,11 +74,11 @@ A full-stack school platform: an **ERP** for the principal and staff, a **public
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity"/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=uui-licht&show_icons=true&hide_border=true&include_all_commits=true&count_private=false&bg_color=0b1026&title_color=22d3ee&icon_color=f472b6&text_color=cbd5e1&ring_color=8b5cf6" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=uui-licht&layout=compact&hide_border=true&bg_color=0b1026&title_color=22d3ee&text_color=cbd5e1" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=uui-licht&show_icons=true&include_all_commits=true&count_private=false&bg_color=0a0a0a&border_color=262626&border_radius=14&title_color=f97316&icon_color=fbbf24&text_color=d4d4d8&ring_color=f97316" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=uui-licht&layout=compact&bg_color=0a0a0a&border_color=262626&border_radius=14&title_color=f97316&text_color=d4d4d8" alt="Top languages"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=uui-licht&hide_border=true&background=0b1026&ring=8b5cf6&fire=f472b6&currStreakLabel=22d3ee&sideLabels=cbd5e1&currStreakNum=e6f1ff&sideNums=e6f1ff&dates=94a3b8&stroke=1e293b" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=uui-licht&background=0a0a0a&border=262626&border_radius=14&ring=f97316&fire=fbbf24&currStreakLabel=f97316&sideLabels=d4d4d8&currStreakNum=fafafa&sideNums=fafafa&dates=71717a&stroke=262626" alt="Contribution streak"/>
 </p>
 
 <p align="center">
@@ -89,4 +89,6 @@ A full-stack school platform: an **ERP** for the principal and staff, a **public
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:8b5cf6,100:f472b6&height=120&section=footer&text=Thanks%20for%20visiting&fontSize=22&fontColor=ffffff&fontAlignY=72&animation=twinkling" width="100%" alt="Thanks for visiting"/>
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<a href="https://www.linkedin.com/in/aliusama081/"><img src="assets/footer.svg" width="100%" alt="Let's build something together. Ali Usama. LinkedIn /in/aliusama081 · aliusama.king@gmail.com · github.com/uui-licht"/></a>

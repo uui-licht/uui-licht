@@ -1,21 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="GitHub activity">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="GitHub activity">
   <title>GitHub activity</title>
-  <defs><linearGradient id="aur" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0; 0.3 0; -0.3 0" dur="8s" repeatCount="indefinite"/>
+  <defs>
+    <linearGradient id="emberText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fdba74"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#ef4444"/>
     </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f1d1d" stop-opacity="0"/><stop offset=".25" stop-color="#b91c1c"/>
+      <stop offset=".55" stop-color="#f97316"/><stop offset=".8" stop-color="#fbbf24"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f97316"/><stop offset=".3" stop-color="#ef4444" stop-opacity=".5"/><stop offset="1" stop-color="#232323" stop-opacity="0"/></linearGradient>
     <style>
-      .s { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
-      .line { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.2s .2s cubic-bezier(.2,.8,.2,1) forwards; }
+      .up { opacity: 0; animation: up .8s cubic-bezier(.2,.8,.2,1) forwards; }
+      @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      .rule { transform-origin: 8px 0; transform: scaleX(0); animation: grow 1.2s cubic-bezier(.2,.8,.2,1) .3s forwards; }
       @keyframes grow { to { transform: scaleX(1); } }
-      .dot { animation: run 3.2s ease-in-out 1.4s infinite; }
-      @keyframes run { from { transform: translateX(0); opacity: 1; } to { transform: translateX(1080px); opacity: 0; } }
-      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise { opacity: 1 !important; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .up { opacity: 1 !important; } } @media (prefers-reduced-motion: reduce) { .rule { transform: none !important; } }
     </style>
   </defs>
-  <rect x="2" y="12" width="44" height="44" rx="12" fill="url(#aur)" fill-opacity=".16" stroke="url(#aur)" stroke-width="1.5"/>
-  <text class="s" x="24" y="42" font-size="22" text-anchor="middle">📈</text>
-  <text class="s" x="62" y="44" font-size="28" font-weight="800" fill="url(#aur)">GitHub activity</text>
-  <rect class="line" x="62" y="60" width="1136" height="2" rx="1" fill="url(#aur)" opacity=".7"/>
-  <circle class="dot" cx="66" cy="61" r="3.5" fill="#ffffff"/>
+  <g class="up">
+    <text x="8" y="30" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#f97316" letter-spacing="2">// 05</text>
+    <text x="8" y="80" font-size="44" fill="#fafafa"><tspan font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="-1.4">GitHub</tspan><tspan font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-style="italic" fill="url(#emberText)" font-size="48" dx="12">activity</tspan></text>
+    <text x="1192" y="80" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#71717a" letter-spacing="1.6" text-anchor="end">COMMITS · STREAK · LANGUAGES</text>
+  </g>
+  <rect class="rule" x="8" y="102" width="1184" height="1.5" fill="url(#rule)"/>
 </svg>

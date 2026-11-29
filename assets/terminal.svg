@@ -2,22 +2,22 @@
   <title>About Ali Usama</title>
   <defs>
     <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0b1026"/>
-      <stop offset="1" stop-color="#05070f"/>
+      <stop offset="0" stop-color="#0f0f0f"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.5" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#f472b6"/>
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="0.5" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#fbbf24"/>
     </linearGradient>
     <clipPath id="win"><rect width="1200" height="330" rx="16"/></clipPath>
     <style>
       .m { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; font-size: 19px; }
-      .prompt { fill: #22d3ee; } .path { fill: #94a3b8; } .cmd { fill: #e6f1ff; }
-      .out { fill: #cbd5e1; } .hi { fill: #f472b6; } .ok { fill: #a3e635; } .dim { fill: #64748b; }
+      .prompt { fill: #f97316; } .path { fill: #a1a1aa; } .cmd { fill: #fafafa; }
+      .out { fill: #d4d4d8; } .hi { fill: #fbbf24; } .ok { fill: #4ade80; } .dim { fill: #71717a; }
 
       /* typing: a cover in the background colour slides right in character steps */
-      .cover { fill: #080c1c; }
+      .cover { fill: #0b0b0b; }
       .t1 { animation: type 0.7s steps(6) 0.4s forwards; }
       .t2 { animation: type 0.9s steps(13) 2.0s forwards; }
       .t3 { animation: type 0.9s steps(12) 3.8s forwards; }
@@ -44,14 +44,14 @@
   <g clip-path="url(#win)">
     <rect width="1200" height="330" fill="url(#tbg)"/>
     <!-- title bar -->
-    <rect width="1200" height="42" fill="#10162e"/>
-    <circle cx="26" cy="21" r="7" fill="#fb7185"/>
-    <circle cx="50" cy="21" r="7" fill="#f472b6"/>
-    <circle cx="74" cy="21" r="7" fill="#22d3ee"/>
+    <rect width="1200" height="42" fill="#161616"/>
+    <circle cx="26" cy="21" r="7" fill="#3f3f46"/>
+    <circle cx="50" cy="21" r="7" fill="#3f3f46"/>
+    <circle cx="74" cy="21" r="7" fill="#3f3f46"/>
     <text class="m dim" x="600" y="27" font-size="15" text-anchor="middle">ali@aror-university: ~/profile — zsh</text>
 
     <!-- body: background colour behind the text lines -->
-    <rect y="42" width="1200" height="288" fill="#080c1c"/>
+    <rect y="42" width="1200" height="288" fill="#0b0b0b"/>
 
     <!-- 1: whoami -->
     <g class="m">
@@ -73,8 +73,8 @@
       <text x="32" y="306"><tspan class="prompt">➜</tspan><tspan class="path" dx="10">~</tspan><tspan class="cmd" dx="12">echo $STATUS</tspan></text>
       <rect class="cover t4" style="--w:136px" x="84" y="288" width="136" height="26"/>
       <text class="o o4" x="250" y="306"><tspan class="ok">✔</tspan><tspan class="out"> open to remote software engineering roles</tspan></text>
-      <rect class="caret" x="760" y="290" width="11" height="21" fill="#f472b6"/>
+      <rect class="caret" x="760" y="290" width="11" height="21" fill="#fbbf24"/>
     </g>
   </g>
-  <rect class="border" x="1" y="1" width="1198" height="328" rx="16" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <rect class="border" x="1" y="1" width="1198" height="328" rx="16" fill="none" stroke="url(#edge)" stroke-width="1.2" stroke-opacity=".5"/>
 </svg>
