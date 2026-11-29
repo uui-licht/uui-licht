@@ -3,14 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Full-stack+apps+with+React+%2B+Node.js+%2B+Express;REST+APIs%2C+JWT+auth+and+SQL+databases;Desktop+software+in+Java+and+Python;AI+tools+that+run+on+a+normal+CPU" alt="Full-stack apps with React and Node.js · REST APIs, JWT auth and SQL · Desktop software in Java and Python · AI tools on a normal CPU"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=Full-stack+apps+with+React+%2B+Node.js+%2B+Express;REST+APIs%2C+JWT+auth+and+SQL+databases;Desktop+software+in+Java+and+Python;AI+tools+that+run+on+a+normal+CPU;Open+to+remote+roles+%E2%80%94+let%27s+talk!" alt="Full-stack apps with React and Node.js · REST APIs, JWT auth and SQL · Desktop software in Java and Python · AI tools on a normal CPU"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Software%20engineering%20internships-a3e635?style=for-the-badge&labelColor=0b1026" alt="Open to software engineering internships"/>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20software%20engineering%20roles-a3e635?style=for-the-badge&labelColor=0b1026" alt="Open to remote software engineering roles"/>
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/aliusama081/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Usama-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0b1026" alt="LinkedIn"/></a>
   <a href="mailto:aliusama.king@gmail.com"><img src="https://img.shields.io/badge/Email-aliusama.king-22d3ee?style=flat-square&logo=gmail&logoColor=white&labelColor=0b1026" alt="Email"/></a>
   <a href="https://instagram.com/_aliusama_"><img src="https://img.shields.io/badge/Instagram-__aliusama__-f472b6?style=flat-square&logo=instagram&logoColor=white&labelColor=0b1026" alt="Instagram"/></a>
   <img src="https://komarev.com/ghpvc/?username=uui-licht&label=Profile%20views&color=8b5cf6&style=flat-square" alt="Profile views"/>
@@ -21,7 +22,7 @@
 <img src="assets/title-about.svg" width="100%" alt="About me"/>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="whoami: Ali Usama, full-stack software engineer and AI student at Aror University. Stack: React, Vite, Tailwind, Node.js, Express, FastAPI, Python, Java, MySQL, SQLite. Open to software engineering internships."/>
+  <img src="assets/terminal.svg" width="100%" alt="whoami: Ali Usama, full-stack software engineer and AI student at Aror University. Stack: React, Vite, Tailwind, Node.js, Express, FastAPI, Python, Java, MySQL, SQLite. Open to remote software engineering roles."/>
 </p>
 
 <img src="assets/title-featured.svg" width="100%" alt="Featured project"/>

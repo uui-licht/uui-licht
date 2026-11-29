@@ -65,9 +65,9 @@
     <!-- left: intro -->
     <g class="s">
       <g class="rise d1">
-        <rect x="64" y="58" width="252" height="34" rx="17" fill="#22d3ee" fill-opacity=".08" stroke="url(#aur)" stroke-width="1.5"/>
+        <rect x="64" y="58" width="270" height="34" rx="17" fill="#22d3ee" fill-opacity=".08" stroke="url(#aur)" stroke-width="1.5"/>
         <circle class="pulse" cx="86" cy="75" r="5" fill="#a3e635"/><circle cx="86" cy="75" r="5" fill="#a3e635"/>
-        <text class="m" x="100" y="80" font-size="14" fill="#e6f1ff">open to SWE internships</text>
+        <text class="m" x="100" y="80" font-size="14" fill="#e6f1ff">open to remote SWE roles</text>
       </g>
       <text class="rise d2" x="62" y="168" font-size="76" font-weight="800" fill="url(#aur)" letter-spacing="-2">Ali Usama</text>
       <text class="rise d3" x="64" y="214" font-size="27" font-weight="700" fill="#e6f1ff">Full-Stack Software Engineer</text>
