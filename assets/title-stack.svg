@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" role="img" aria-label="Tech stack">
+  <title>Tech stack</title>
+  <defs><linearGradient id="aur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0; 0.3 0; -0.3 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .s { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+      .line { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.2s .2s cubic-bezier(.2,.8,.2,1) forwards; }
+      @keyframes grow { to { transform: scaleX(1); } }
+      .dot { animation: run 3.2s ease-in-out 1.4s infinite; }
+      @keyframes run { from { transform: translateX(0); opacity: 1; } to { transform: translateX(1080px); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise { opacity: 1 !important; } }
+    </style>
+  </defs>
+  <rect x="2" y="12" width="44" height="44" rx="12" fill="url(#aur)" fill-opacity=".16" stroke="url(#aur)" stroke-width="1.5"/>
+  <text class="s" x="24" y="42" font-size="22" text-anchor="middle">🛠️</text>
+  <text class="s" x="62" y="44" font-size="28" font-weight="800" fill="url(#aur)">Tech stack</text>
+  <rect class="line" x="62" y="60" width="1136" height="2" rx="1" fill="url(#aur)" opacity=".7"/>
+  <circle class="dot" cx="66" cy="61" r="3.5" fill="#ffffff"/>
+</svg>

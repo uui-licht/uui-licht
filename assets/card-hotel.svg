@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" role="img" aria-label="Hotel Management: The same desktop app in two stacks: Python + Tkinter + MySQL, and Java 17 + JavaFX + SQLite with Maven. Rooms, check-in/out, invoices.">
+  <title>Hotel Management</title>
+  <defs><linearGradient id="aur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0; 0.3 0; -0.3 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#05070f"/></linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="580" height="250" rx="20"/></clipPath>
+    <style>
+      .s { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; } .m { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
+      .in { opacity: 0; animation: in .8s cubic-bezier(.2,.8,.2,1) forwards; }
+      @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+      .shine { animation: shine 5s ease-in-out 1.2s infinite; }
+      @keyframes shine { 0% { transform: translateX(-160px); } 45%, 100% { transform: translateX(740px); } }
+      .border { stroke-dasharray: 1700; stroke-dashoffset: 1700; animation: draw 1.6s ease-out forwards; }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise { opacity: 1 !important; } }
+      @media (prefers-reduced-motion: reduce) { .in { opacity: 1 !important; } .border { stroke-dashoffset: 0 !important; } .shine { display: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="580" height="250" fill="url(#bg)"/>
+    <rect width="580" height="250" fill="url(#glow)"/>
+    <rect class="shine" x="0" y="0" width="90" height="250" fill="#ffffff" fill-opacity=".05" transform="skewX(-20)"/>
+    <g class="in s">
+      <rect x="32" y="30" width="48" height="48" rx="14" fill="#8b5cf6" fill-opacity=".16" stroke="#8b5cf6" stroke-opacity=".6"/>
+      <text x="56" y="63" font-size="24" text-anchor="middle">🏨</text>
+      <text x="96" y="62" font-size="25" font-weight="800" fill="#e6f1ff">Hotel Management</text>
+      <text class="m" x="548" y="60" font-size="13" fill="#8b5cf6" text-anchor="end">view repo →</text>
+      <text x="32" y="120" font-size="15.5" fill="#94a3b8">The same desktop app in two stacks: Python +</text><text x="32" y="144" font-size="15.5" fill="#94a3b8">Tkinter + MySQL, and Java 17 + JavaFX + SQLite</text><text x="32" y="168" font-size="15.5" fill="#94a3b8">with Maven. Rooms, check-in/out, invoices.</text>
+      <rect x="32" y="196" width="49" height="28" rx="14" fill="#8b5cf6" fill-opacity=".12" stroke="#8b5cf6" stroke-opacity=".45"/><text class="m" x="56" y="215" font-size="12.5" fill="#e6f1ff" text-anchor="middle">Java</text><rect x="88.8" y="196" width="65" height="28" rx="14" fill="#8b5cf6" fill-opacity=".12" stroke="#8b5cf6" stroke-opacity=".45"/><text class="m" x="121" y="215" font-size="12.5" fill="#e6f1ff" text-anchor="middle">JavaFX</text><rect x="162.0" y="196" width="57" height="28" rx="14" fill="#8b5cf6" fill-opacity=".12" stroke="#8b5cf6" stroke-opacity=".45"/><text class="m" x="190" y="215" font-size="12.5" fill="#e6f1ff" text-anchor="middle">MySQL</text><rect x="227.0" y="196" width="57" height="28" rx="14" fill="#8b5cf6" fill-opacity=".12" stroke="#8b5cf6" stroke-opacity=".45"/><text class="m" x="256" y="215" font-size="12.5" fill="#e6f1ff" text-anchor="middle">Maven</text>
+    </g>
+  </g>
+  <rect class="border" x="1" y="1" width="578" height="248" rx="19" fill="none" stroke="url(#aur)" stroke-width="1.6"/>
+</svg>
